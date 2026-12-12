@@ -17,6 +17,8 @@ The fundamental difference between an automation-first organization and an AI-na
 | Human role | Post-hoc reviewer | Responsible designer, supervisor, and owner of exceptions |
 | Scaling pattern | More tools and pilots | A repeatable workflow-redesign loop |
 
+There is a simple test of whether a project has actually crossed into redesign: **remove the project team and see whether the workflow still runs.** [third-party verified] At the 2026 ThinkAI conference, operational leaders from urban and rural hospital systems used exactly this as the line between a pilot and an operation: almost every hospital system has AI deployed somewhere, yet very few have changed how they operate. The test therefore is neither the number of deployments nor the results during the pilot, but whether the workflow still runs once the project team leaves and external support ends — if not, it was a project, not a capability<sup><a href="12-appendix-a-sources.md#8-158">[8-158]</a></sup>. **The definition earns its keep because it moves acceptance to the moment after external support ends: most AI projects are "successful" under conditions — consultants on site, clean data, humans catching every exception — that the organization itself will never keep.**
+
 ## 5.2 Nine Key Workflow Redesigns
 
 **1. Start from business outcomes, not AI tools.** Outcomes must be specific enough to guide trade-offs: "30% fewer supplier-invoice exceptions without adding approval risk" beats "use AI in finance." Technology choices follow workflow intent.
