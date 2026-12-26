@@ -1,15 +1,5 @@
 [
  {
-  "date": "2026-08-30",
-  "stars": 2,
-  "clones_14d": 192,
-  "clones_uniq_14d": 77,
-  "views_14d": 91,
-  "views_uniq_14d": 13,
-  "cf_req_7d": 32458,
-  "cf_uniq_7d": 379
- },
- {
   "date": "2026-09-06",
   "stars": 15,
   "clones_14d": 223,
@@ -158,5 +148,15 @@
   "views_uniq_14d": 54,
   "cf_req_7d": 106088,
   "cf_uniq_7d": 5219
+ },
+ {
+  "date": "2026-12-27",
+  "stars": 32,
+  "clones_14d": 79,
+  "clones_uniq_14d": 44,
+  "views_14d": 186,
+  "views_uniq_14d": 64,
+  "cf_req_7d": 41405,
+  "cf_uniq_7d": 4018
  }
 ]
